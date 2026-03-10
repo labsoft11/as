@@ -1,0 +1,61 @@
+4th Prac
+
+Go to FireFox --->
+
+on the top-right of the Screen --> Click on Selenium ide -->
+click on --> Create project 
+
+Enter the project name ---> Selenium IDE dialog box would appear
+
+on Tests click on + icon to create the Test case 
+
+In the Playback base URL type --  https://www.amazon.com/
+
+after that click on Start Recording 
+
+Do behaviour on Website like (click, select, etc.)
+
+then Click on Run All Tests Cases.
+
+
+Record Test Case :
+
+Enter the URL of the web application to be tested.
+Selenium IDE automatically starts recording user actions.
+Perform actions such as:
+Opening a webpage
+Clicking buttons or links
+Entering text in input fields
+Each action is recorded as a command in the test case table
+
+
+Add Command Manually
+Click on the Add Command button.
+Enter the required command (e.g., click, type, open).
+Specify the target element and value if required.
+The command is added to the test case
+
+Add Comment
+
+Right-click on a command line.
+Select Insert new comment.
+Enter the comment explaining the purpose of the step.
+Close the comment and continue from the next line.
+
+
+Save the Test Case
+Click on Save Project.
+The test case is saved for future execution.
+Saved test cases can be reused or modified later
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,98 @@
+5th Prac
+
+
+Steps : 
+
+Go to FireFox --->
+
+on the top-right of the Screen --> Click on Selenium ide -->
+click on --> Create project 
+
+Enter the project name ---> Selenium IDE dialog box would appear
+
+on Tests click on + icon to create the Test case 
+
+Use Assert title -->
+
+Url : https://www.wikipedia.org/
+
+Command            Target       Value
+
+open                /
+assert title     Wikipedia
+close
+
+
+then Click on run all test cases
+
+Use Verify Title -->
+
+
+Url : https://www.wikipedia.org/
+
+Command            Target       Value
+
+open                /
+verify title     Wikipedia
+close
+
+
+then Click on run all test cases
+
+Use assert text -->
+
+Url : https://omayo.blogspot.com/
+
+Command            Target       Value
+
+open                /
+assert text     id=but2        Button2
+close
+
+then Click on run all test cases
+
+
+assert Element Present --->
+
+Url : https://omayo.blogspot.com/
+
+  Command                Target         Value
+
+open                      /
+assert element present  id=ta1       
+close
+
+then Click on run all test cases
+
+assert editable Present  -->
+
+
+Url : https://omayo.blogspot.com/
+
+Command                Target         Value
+
+open                      /
+assert element present  id=ta1
+close
+
+
+then Click on run all test cases
+
+
+Use Store & echo Command  -->
+
+Url : https://omayo.blogspot.com/
+
+
+Command                Target         Value
+
+open                      /
+store                  matkarlala     name
+echo                   ${name}        
+close
+
+then Click on run all test cases
+
+
+
+

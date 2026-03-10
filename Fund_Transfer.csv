@@ -1,0 +1,33 @@
+﻿v2.id,title,description,preconditions,postconditions,tags,priority,severity,type,behavior,automation,status,is_flaky,layer,steps_type,steps_actions,steps_result,steps_data,milestone_id,milestone,suite_id,suite_parent_id,suite,suite_without_cases,parameters,is_muted
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+1,Funds Transfer - Same Bank Account,Verify user can transfer funds between accounts within same bank,User logged into banking system with sufficient balance.,Transaction completed and balance updated.,"transfer,samebank,transaction",high,critical,functional,positive,is-not-automated,actual,no,e2e,classic,"1. ""Click Transfer Funds""
+2. ""Select From Account""
+3. ""Select To Account (Same Bank)""
+4. ""Enter Transfer Amount""
+5. ""Click Submit""
+6. ""Enter OTP""
+7. ""Confirm Transaction""","1. ""Transfer page opens""
+2. ""From account selected""
+3. ""Recipient account selected""
+4. ""Amount accepted""
+5. ""OTP screen displayed""
+6. ""OTP validated""
+7. ""Transaction successful message displayed""
+2. ""Sign-in successful""
+3. """"
+4. ""Auto-populate login info""
+5. ""Return to home screen""
+","1. ""Transfer Menu""
+2. ""Savings Account""
+3. ""Checking Account""
+4. ""5000""
+5. ""Submit Button""
+6. ""Valid OTP""
+7. ""Confirm""
+2. ""Login \/ Pass""
+3. ""www.qase.io\/login Password: 1235""
+4. ""Testing page""
+5. ""Logout page""
+",1,,1,,Funds Transfer,,"Parameter:Value one
+Parameter:Value two",yes

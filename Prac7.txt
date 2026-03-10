@@ -1,0 +1,79 @@
+7th Prac Qase : Study of Any Test Management Tool
+
+Steps :
+
+1. Go to Qase Dashboard → Click on “Create New Project” → Enter:
+ Project Name: Banking Application & Project Code as BA
+ Click Create Project
+
+2. Create test Case in Login & Authentication:
+
+Fill in the Following in the Test:
+• Title: Valid Login with Correct Credentials
+• Status: Actual
+• Severity: Normal
+• Priority: Medium
+
+
+Step Action                 Expected Result
+Open login page          Login page displayed
+Enter valid username       Username accepted
+Enter valid password         Password masked
+Click Login OTP               screen displayed
+
+
+Click on “Save”
+
+5. Make one test Case with following:
+• Title: Login fails after 3 invalid attempts
+• Serverity : Critical
+• Priority: High
+• Parameter1: User name , Value: username1
+• Parmeter2: Password, Value: password1
+
+
+Step Action                        Expected Result
+Enter Valid                        username Accepted
+Enter invalid                     password Error message
+Repeat invalid login 3 times      Account temporarily locked
+Attempt login                      Lockout message shown
+
+
+Click on Save
+
+7. Create one more test case as per following:
+• Title
+• Severity: Critical
+• Priority: High
+• Type: Functional
+• Layer: E2E
+• Is flaky: NO
+• Pre-conditions: User has successfully entered valid username and password
+OTP is generated and sent to registered mobile/email
+
+
+Step Action                                        Expected Result
+Enter valid username and password                 OTP screen appears
+Enter correct OTP                           User is logged in successfully
+Logout                                              User session ends
+Login again                                        OTP screen appears
+Enter incorrect                                  Error message displayed
+Enter expired OTP                              "OTP expired" message shown
+Leave OTP field blank                         "OTP required" validation shown
+
+Click on “Save”
+
+Create a Suite “Fund Transfer”
+
+
+Make the Changes in the excel sheet Fundtransfer.csv
+
+Click on the 3 dots and go to “Import Data” -> “Import Test Cases”
+
+The Fields will get automatically filled:
+
+Create 3rd Suite “Logout and Session Management
+add The Test cases
+
+
+

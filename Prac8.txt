@@ -1,0 +1,9 @@
+Q.8 Study of Any open-source testing tool.
+
+Go → Test Runs → Start new Test Run → Select all the repositories → Click “Done” → “Start Run"
+
+Click on each test Cases Changed the Status of it According to Given Test Case For Example(Passed, Failed & Blocked)
+
+Then See the Status Chart of Completion rate.
+
+Finished Prac

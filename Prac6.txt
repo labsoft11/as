@@ -1,0 +1,96 @@
+6th Bugzilla-Mozilla
+
+Steps:
+
+Go to Bugzilla site :  https://bugzilla.mozilla.org/home
+
+Then The Bugzilla Welcome Page Would be Appear
+
+Click on 3rd option Report a new bug in a Mozilla product --->
+Click on Firefox
+
+Then the Enter a bug page would appear :
+
+type a Bug in --> Click on Find Similar issues 
+
+pick any random bug from below list
+
+click on it
+
+The picked Bug Page would appear --> Click on new/Clone	dropdown
+
+click on option as a clone of this bug
+
+
+then change the Description According to your Bug 
+paste it in Description Feild
+
+Here the First part Finished
+
+Then Go to Navigation Bar and Click on ---> 3 dots --> Click on Reports
+
+Take the below Parameters in Following Fields
+
+Horizontal Axis : Rank
+Vertical Axis : Status
+Multiple Tables : Type 
+
+Then Click on generate Report
+
+Report would Displayed and Click on CSV to Download the .csv File
+
+Prac Finished  
+
+
+Demo Descrption :
+
+
+Bug 1 — Forgot password link redirects incorrectly
+Title: Forgot Password link opens wrong page
+Product: Library Management System
+Component: Forgot Password
+Severity: Major
+Priority: P2 – High
+Status: New
+Scenario / Description:
+When the user clicks on the forgot password link it redirects to home page instead of reset page.
+Steps to Reproduce:
+1. Open the Library Management System login page
+2. Locate the forget password link.
+3. Click on the forget password link.
+Expected Result:
+User should be redirected to reset page.
+Actual Result:
+User is redirected to home page instead of reset page.
+Focus Area: Functional Defect / Navigation
+Reported By: ____________________
+Date: ____________________
+
+
+2 demo :
+
+
+Bug 2 — Logout Does Not End Session
+Title: User remains logged in after logout
+Product: Library Management System
+Component: Log out
+Severity: Critical
+Priority: P1 – Very High
+Status: New
+Scenario / Description:
+When the user clicks on the logout button, the home page opens again and the user is still logged in.
+Steps to Reproduce:
+1. Open the Library Management System home page.
+2. Locate the logout button.
+3. Click on the logout button.
+Expected Result:
+User should be logged out and home page is opened.
+Actual Result:
+User is redirected to home page but remains logged in.
+Focus Area: Session Management
+Reported By: ____________________
+Date: ____________________
+
+
+
+

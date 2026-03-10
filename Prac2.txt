@@ -1,0 +1,40 @@
+Prac2
+
+Q. Write a test case for any application. 
+
+Module 1: Login Module
+1. The system shall allow a user to log in only if a valid username and password are provided.
+2. The system shall display an error message if the user enters an invalid username or password.
+3. The username must meet the minimum and maximum length requirements defined by the system.
+4. The password must meet the minimum and maximum length requirements defined by the system.
+5. After three consecutive failed login attempts, the system shall lock the user account and display an appropriate message.
+6. Only existing and registered users are allowed to access the system.
+
+
+Module 2: Fund Transfer Module
+1. The system shall allow fund transfer only when the sender has sufficient account balance.
+2. The transfer amount must be within the defined minimum and maximum transaction limits.
+3. The system shall display an error message for invalid beneficiary account details.
+4. The system shall require confirmation before processing a fund transfer.
+5. Upon successful transfer, the system shall update the sender’s and receiver’s account balances.
+6. The system shall display a success message after a successful fund transfer.
+
+
+Module 3: Check Balance Module
+1. The system shall allow logged-in users to view their current account balance.
+2. The system shall display the correct and updated balance after any transaction.
+3. Unauthorized users shall not be allowed to access balance details.
+4. The system shall display an error message if balance information cannot be retrieved.
+5. The balance details shall be displayed in a clear and readable format.
+
+
+Module 4: Profile Update Module
+1. The system shall allow users to update their profile details only after successful login.
+2. Mandatory fields such as name, email, and contact number must not be left empty.
+3. The system shall validate all user inputs before saving the updated profile.
+4. The system shall display an error message for invalid input formats.
+5. Upon successful update, the system shall save the changes and display a confirmation message.
+6. The updated profile details shall be reflected immediately after saving.
+
+
+
